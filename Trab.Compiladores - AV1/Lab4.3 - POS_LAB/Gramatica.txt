@@ -1,0 +1,17 @@
+<Historia> ::= <Frase> <Continuacao>
+
+<Continuacao> ::= <Conector> <Frase> <Continuacao> | ε
+
+<Frase> ::= "O" <Personagem> <Verbo> "o" <Objeto> <Complemento> "."
+
+<Complemento> ::= <Adv> | ε
+
+<Personagem> ::= "gato" | "menino" | "dragao" | "cavaleiro"
+
+<Verbo> ::= "comeu" | "achou" | "derrubou" | "segurou"
+
+<Objeto> ::= "pao" | "livro" | "castelo" | "espada"
+
+<Adv> ::= "rapidamente" | "lentamente" | "silenciosamente"
+
+<Conector> ::= "e" | "depois"
